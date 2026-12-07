@@ -4,5 +4,6 @@
   "category": "AI/ML",
   "image": "https://raw.githubusercontent.com/two-workspaces/deeptutor/main/icon.png",
   "short_name": "DeepTutor Server",
-  "id": "98067581-94e5-44f7-822e-2dac72c54abc"
+  "id": "98067581-94e5-44f7-822e-2dac72c54abc",
+  "published": true
 }
