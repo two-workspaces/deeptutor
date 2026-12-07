@@ -3,5 +3,6 @@
   "description": "Personal AI tutor: chat, quizzes, deep research. Sign-in on, data kept.",
   "category": "AI/ML",
   "image": "https://raw.githubusercontent.com/two-workspaces/deeptutor/main/icon.png",
-  "short_name": "DeepTutor Server"
+  "short_name": "DeepTutor Server",
+  "id": "98067581-94e5-44f7-822e-2dac72c54abc"
 }
