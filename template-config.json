@@ -1,0 +1,54 @@
+{
+ "services": {
+  "de76b8e0-1299-47e7-b2a9-4af8d12ab3ab": {
+   "icon": "https://raw.githubusercontent.com/two-workspaces/deeptutor/main/icon.png",
+   "name": "DeepTutor",
+   "deploy": {
+    "startCommand": null,
+    "healthcheckPath": "/api/auth/status",
+    "restartPolicyType": "ON_FAILURE",
+    "restartPolicyMaxRetries": 10
+   },
+   "source": {
+    "repo": "https://github.com/two-workspaces/deeptutor",
+    "rootDirectory": null
+   },
+   "variables": {
+    "ADMIN_USERNAME": {
+     "isOptional": true,
+     "description": "Username of the administrator created on the first boot. Editing it later has no effect.",
+     "defaultValue": "admin"
+    },
+    "ADMIN_PASSWORD": {
+     "isOptional": false,
+     "description": "Administrator password, set on the first boot (12+ characters). Change it in the app afterwards: editing this variable later has no effect.",
+     "defaultValue": "${{secret(24, \"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789\")}}"
+    },
+    "PORT": {
+     "isOptional": true,
+     "description": "Port Railway routes to and health-checks. Keep 3782: the web app listens there.",
+     "defaultValue": "3782"
+    },
+    "RAILWAY_HEALTHCHECK_TIMEOUT_SEC": {
+     "isOptional": true,
+     "description": "How long Railway waits for the first healthy response. The first boot prepares the data volume.",
+     "defaultValue": "600"
+    }
+   },
+   "networking": {
+    "serviceDomains": {
+     "<hasDomain>:3782": {
+      "port": 3782
+     }
+    },
+    "tcpProxies": {}
+   },
+   "volumeMounts": {
+    "59380f8d-146c-4484-b29e-9c2f7d4598c8": {
+     "mountPath": "/app/data"
+    }
+   }
+  }
+ },
+ "buckets": {}
+}

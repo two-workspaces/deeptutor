@@ -1,0 +1,7 @@
+{
+  "name": "DeepTutor",
+  "description": "Personal AI tutor: chat, quizzes, deep research. Sign-in on, data kept.",
+  "category": "AI/ML",
+  "image": "https://raw.githubusercontent.com/two-workspaces/deeptutor/main/icon.png",
+  "short_name": "DeepTutor Server"
+}
